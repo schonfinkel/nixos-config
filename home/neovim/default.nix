@@ -32,21 +32,8 @@ in
 
       extraConfig = ''
         lua << EOF
-          -- Add the XDG config path to the Lua package path
-          package.path = package.path .. ";${config.xdg.configHome}/nvim/?.lua"
-          
-          -- Load modular settings
-          require("settings")
-          require("line")
-          require("lsp")
-          require("cmp")
-          require("debugging")
-          require("tabs")
-          require("git")
-          require("files")
-          require("preview")
-          require("terminal")
-          require("treesitter")
+          require("config")
+          require("plugins")
         EOF
       '';
 
