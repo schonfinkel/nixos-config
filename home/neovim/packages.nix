@@ -14,8 +14,10 @@ in
     autoclose-nvim
     comment-nvim
     hologram-nvim
+    multicursor-nvim
+    nvim-surround
     vim-which-key
-    vim-visual-multi
+    vim-sleuth
     snacks-nvim
     opencode-nvim
   ];
@@ -95,13 +97,14 @@ in
   ];
   prv = with private; [ vim-taskjuggler ];
   tooling = with plugins; [
-    diffview-nvim
     direnv-vim
     gitsigns-nvim
     Ionide-vim
     live-preview-nvim
     neogit
     nvim-dbee
+    # Installed only; setup and mappings are intentionally deferred.
+    octo-nvim
     vim-just
     vim-nix
     vim-terraform
