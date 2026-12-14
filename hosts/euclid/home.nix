@@ -51,6 +51,7 @@
 
   homeModules.noctalia = {
     enable = true;
+    timeZone = "America/Sao_Paulo";
   };
 
   homeModules.ghostty = {

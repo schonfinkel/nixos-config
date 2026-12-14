@@ -163,6 +163,7 @@
   hostModules.commons = {
     enable = true;
     hostName = "euclid";
+    timeZone = "America/Sao_Paulo";
   };
 
   hostModules.gaming = {
