@@ -579,7 +579,7 @@ in
         ++ (lib.optionals cfg.clients.codex (
           [ agents.codex ] ++ (lib.optional (secretServers != { }) codexw)
         ))
-        ++ (lib.optionals cfg.clients.cursor [ agents.cursor-agent ])
+        ++ (lib.optionals cfg.clients.cursor [ pkgs.cursor-cli ])
         ++ (lib.optionals cfg.clients.opencode [ agents.opencode ]);
 
       # Per-project profile switching for Claude Code subscriptions. Add
